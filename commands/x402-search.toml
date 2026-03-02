@@ -1,0 +1,6 @@
+description = "Search x402 services by keyword"
+prompt = """
+Search for x402 services matching: $input
+
+Use the search_services tool with the user's query. Present results with service name, URL, pricing, and a brief description of what the service offers.
+"""

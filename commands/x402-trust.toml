@@ -1,0 +1,6 @@
+description = "Get trust attestation for an x402 service"
+prompt = """
+Get a signed trust attestation for the x402 service: $input
+
+Use get_attestation to retrieve a cryptographically-signed EdDSA JWT attestation. Show the service name, trust score, last verified timestamp, and the raw JWT if requested.
+"""

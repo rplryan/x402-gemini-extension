@@ -1,0 +1,12 @@
+{
+  "name": "x402-discovery",
+  "version": "1.0.0",
+  "description": "Discover, search, and verify x402-payable APIs for AI agents. Powered by the x402 Service Discovery API — 251+ indexed services with trust scoring, uptime monitoring, and EdDSA attestations.",
+  "mcpServers": {
+    "x402-discovery": {
+      "httpUrl": "https://x402-discovery-api.onrender.com/mcp/",
+      "description": "x402 Service Discovery — discover payable APIs for AI agents"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

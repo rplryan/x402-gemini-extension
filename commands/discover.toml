@@ -1,0 +1,7 @@
+description = "Discover x402-payable APIs and services"
+prompt = """
+Use the discover_services tool to find x402-payable services. Show the results as a formatted table with: service name, category, price per call, uptime %, and a short description.
+
+If the user specified a category or search term: $input
+If no input, show the top 10 services by trust score.
+"""
